@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\models\\consolelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\models\\consolelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\models\\filelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\models\\filelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\interfaces\\ilogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\interfaces\\ilogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\models\\cardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\models\\cardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\interfaces\\ipayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\interfaces\\ipayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\models\\cashpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\models\\cashpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\models\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\models\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\models\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\models\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\interfaces\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\interfaces\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\models\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\models\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\interface\\interface\\interface\\models\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B8B716-F1BF-4E11-BEFE-F07D7798816B}|interface\\InterfaceTasks.csproj|solutionrelative:interface\\models\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsoleLogger.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\ConsoleLogger.cs",
+              "RelativeDocumentMoniker": "interface\\Models\\ConsoleLogger.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\ConsoleLogger.cs*",
+              "RelativeToolTip": "interface\\Models\\ConsoleLogger.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:47:55.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FileLogger.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\FileLogger.cs",
+              "RelativeDocumentMoniker": "interface\\Models\\FileLogger.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\FileLogger.cs*",
+              "RelativeToolTip": "interface\\Models\\FileLogger.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:47:43.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ILogger.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\interfaces\\ILogger.cs",
+              "RelativeDocumentMoniker": "interface\\interfaces\\ILogger.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\interfaces\\ILogger.cs*",
+              "RelativeToolTip": "interface\\interfaces\\ILogger.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:47:05.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CardPayment.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\CardPayment.cs",
+              "RelativeDocumentMoniker": "interface\\Models\\CardPayment.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\CardPayment.cs",
+              "RelativeToolTip": "interface\\Models\\CardPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:27:16.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CashPayment.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\CashPayment.cs",
+              "RelativeDocumentMoniker": "interface\\Models\\CashPayment.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\CashPayment.cs",
+              "RelativeToolTip": "interface\\Models\\CashPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:27:03.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPayment.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\interfaces\\IPayment.cs",
+              "RelativeDocumentMoniker": "interface\\interfaces\\IPayment.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\interfaces\\IPayment.cs",
+              "RelativeToolTip": "interface\\interfaces\\IPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:26:49.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\Rectangle.cs",
+              "RelativeDocumentMoniker": "interface\\Models\\Rectangle.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\Rectangle.cs",
+              "RelativeToolTip": "interface\\Models\\Rectangle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:00:44.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\Circle.cs",
+              "RelativeDocumentMoniker": "interface\\Models\\Circle.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\Circle.cs",
+              "RelativeToolTip": "interface\\Models\\Circle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:00:30.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IShape.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\interfaces\\IShape.cs",
+              "RelativeDocumentMoniker": "interface\\interfaces\\IShape.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\interfaces\\IShape.cs",
+              "RelativeToolTip": "interface\\interfaces\\IShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:00:08.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "bus.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\bus.cs",
+              "RelativeDocumentMoniker": "interface\\Models\\bus.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\bus.cs",
+              "RelativeToolTip": "interface\\Models\\bus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:06:27.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "cat.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\cat.cs",
+              "RelativeDocumentMoniker": "interface\\Models\\cat.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Models\\cat.cs",
+              "RelativeToolTip": "interface\\Models\\cat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:47:08.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Program.cs",
+              "RelativeDocumentMoniker": "interface\\Program.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\interface\\interface\\interface\\Program.cs*",
+              "RelativeToolTip": "interface\\Program.cs*",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwC4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:40:40.944Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

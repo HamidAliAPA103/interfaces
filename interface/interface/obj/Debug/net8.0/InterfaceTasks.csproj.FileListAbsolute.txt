@@ -1,0 +1,14 @@
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\bin\Debug\net8.0\InterfaceTasks.exe
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\bin\Debug\net8.0\InterfaceTasks.deps.json
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\bin\Debug\net8.0\InterfaceTasks.runtimeconfig.json
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\bin\Debug\net8.0\InterfaceTasks.dll
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\bin\Debug\net8.0\InterfaceTasks.pdb
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\obj\Debug\net8.0\InterfaceTasks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\obj\Debug\net8.0\InterfaceTasks.AssemblyInfoInputs.cache
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\obj\Debug\net8.0\InterfaceTasks.AssemblyInfo.cs
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\obj\Debug\net8.0\InterfaceTasks.csproj.CoreCompileInputs.cache
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\obj\Debug\net8.0\InterfaceTasks.dll
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\obj\Debug\net8.0\refint\InterfaceTasks.dll
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\obj\Debug\net8.0\InterfaceTasks.pdb
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\obj\Debug\net8.0\InterfaceTasks.genruntimeconfig.cache
+C:\Users\Classtime.PC_6_213_5\Desktop\interface\interface\interface\obj\Debug\net8.0\ref\InterfaceTasks.dll
